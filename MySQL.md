@@ -13,3 +13,10 @@ _**What it does:**_
 # MySQL
 ### MySQL is an open-source relational database management system (RDBMS) that uses SQL to store and manage data. It's developed and supported by Oracle. 
 
+* Records: Single entry of row called records
+* Entity: A smallest unit that can content a meaningful set of data
+* Entity Instace: single row record / data
+* Vertical Entity: column data
+* Horizontal Entity: row data
+* Database Object: Entity also called Objects
+
